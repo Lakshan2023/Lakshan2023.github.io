@@ -1,208 +1,55 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Publications - Lakshan Cooray</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-            line-height: 1.6;
-            color: #333;
-        }
-
-        /* Navigation Bar */
-        nav {
-            background: #2c2c2c;
-            color: white;
-            padding: 20px 40px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        nav .site-title {
-            font-size: 1.3rem;
-            font-weight: 600;
-            color: white;
-            text-decoration: none;
-        }
-
-        nav .site-title:hover {
-            text-decoration: underline;
-        }
-
-        nav ul {
-            list-style: none;
-            display: flex;
-            gap: 2rem;
-            margin: 0;
-        }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            font-size: 0.95rem;
-            transition: opacity 0.3s;
-        }
-
-        nav a:hover {
-            opacity: 0.8;
-        }
-
-        /* Main Content */
-        main {
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 40px 20px;
-            color: #444;
-            line-height: 1.8;
-        }
-
-        h2 {
-            font-size: 1.3rem;
-            font-weight: 600;
-            margin-top: 2rem;
-            margin-bottom: 1.5rem;
-        }
-
-        h3 {
-            font-size: 1rem;
-            font-weight: 600;
-            margin-top: 1.5rem;
-            margin-bottom: 0.5rem;
-        }
-
-        p {
-            margin-bottom: 1rem;
-            color: #555;
-        }
-
-        a {
-            color: #0066cc;
-            text-decoration: none;
-        }
-
-        a:hover {
-            text-decoration: underline;
-        }
-
-        .paper {
-            margin-bottom: 2rem;
-            padding-bottom: 2rem;
-            border-bottom: 1px solid #ddd;
-        }
-
-        .paper:last-child {
-            border-bottom: none;
-        }
-
-        .paper-meta {
-            font-size: 0.9rem;
-            color: #999;
-            margin-bottom: 0.5rem;
-        }
-
-        footer {
-            text-align: center;
-            padding: 2rem;
-            color: #999;
-            font-size: 0.9rem;
-            border-top: 1px solid #ddd;
-        }
-
-        @media (max-width: 768px) {
-            nav {
-                flex-direction: column;
-                gap: 1rem;
-                text-align: center;
-            }
-
-            nav ul {
-                flex-wrap: wrap;
-                justify-content: center;
-                gap: 1rem;
-            }
-
-            main {
-                padding: 20px 15px;
-            }
-        }
-    </style>
-</head>
-<body>
-    <nav>
-        <a href="index.html" class="site-title">Lakshan Cooray</a>
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="publications.html">Publications</a></li>
-            <li><a href="projects.html">Projects</a></li>
-            <li><a href="contact.html">Contact</a></li>
-        </ul>
-    </nav>
-
-    <main>
-        <h2>Publications</h2>
-
-        <div class="paper">
-            <h3>Can Small Language Models Handle Context-Summarized Multi-Turn Customer-Service QA? A Synthetic Data-Driven Comparative Evaluation</h3>
-            <p class="paper-meta">Lakshan Cooray, Deshan Sumanathilaka, Pattigadapa Venkatesh Raju | 2026</p>
-            <p class="paper-meta">Frontiers in Artificial Intelligence (Natural Language Processing)</p>
-            <p>Customer-service question answering (QA) systems increasingly rely on conversational language understanding. While Large Language Models (LLMs) achieve strong performance, their high computational cost and deployment constraints limit practical use in resource-constrained environments. Small Language Models (SLMs) provide a more efficient alternative, yet their effectiveness for multi-turn customer-service QA remains underexplored, particularly in scenarios requiring dialogue continuity and contextual understanding. In this study, we evaluate whether instruction-tuned SLMs, fine-tuned using parameter-efficient finetuning, can effectively handle context-summarized multi-turn customer-service QA while preserving contextual consistency, response quality and task relevance under computational constraints. We further investigate instruction-tuned SLMs for context-summarized multi-turn customer-service QA using a history summarization strategy to preserve essential conversational state and introduce a conversation stage-based qualitative analysis to evaluate model behavior across different phases of customer-service interactions. The main contributions of this work include the application of parameter-efficient fine-tuning to adapt SLMs for context-summarized multi-turn customer-service QA, a synthetic data construction pipeline for generating a context-summarized multi-turn QA dataset, and a structured evaluation framework combining quantitative metrics with human and LLM-as-a-judge assessments for customer-service QA evaluation. Nine instruction-tuned SLMs are evaluated against three commercial LLMs using lexical and semantic similarity metrics alongside qualitative assessments, including human evaluation and LLM-as-a-judge methods. Results show notable variation across SLMs, with some models demonstrating near-LLM performance, while others struggle to maintain dialogue continuity and contextual alignment. These findings highlight both the potential and current limitations of low-parameter language models for real-world customer-service QA systems.</p>
-            <p><a href="https://arxiv.org/abs/2602.00665">Pre-print</a> | <a href="https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1804284/abstract">Abstract</a></p>
-        </div>
-
-        <div class="paper">
-            <h3>Monocular Depth Estimation for Autonomous Driving: A Survey on Deep Learning Methods, Multi-Task Learning and Robustness in Real-World Conditions</h3>
-            <p class="paper-meta">Lakshan Cooray, Nipuna Senanayake, Deshan Sumanathilaka | 2026</p>
-            <p class="paper-meta">The Visual Computer (International Journal of Computer Graphics) | Under Review</p>
-            <p>Comprehensive survey covering supervised, self-supervised, transformer-based, and multi-task depth estimation methods for autonomous driving systems. The survey examines recent advances in convolutional neural networks, vision transformers, and attention mechanisms for monocular depth prediction. Includes detailed KITTI benchmark analysis and evaluation protocols under standard and adverse conditions (rain, fog, night driving).</p>
-        </div>
-
-        <div class="paper">
-            <h3>From LLMs to SLMs: Advancements, Challenges and Future Directions of Language Models for Customer Interactions</h3>
-            <p class="paper-meta">Lakshan Cooray, Deshan Sumanathilaka, Pattigadapa Venkatesh Raju | 2025</p>
-            <p class="paper-meta">Natural Language Processing (Cambridge University Press) | Under Review</p>
-            <p>Over the past decade, digital customer services have become increasingly common, spanning automated
-                call centres, chat applications, email support and social media. The advancements in natural language
-                processing have made it possible to migrate from rule-based approaches to conversational agents that
-                can interpret and reason about user queries. This paper discusses language model research in customer
-                service mainly based on client-agent question and answering implementations. Furthermore, usage in
-                customer service scenarios in tasks such as intent detection, customer sentiment analysis and dialogue
-                summarisation will be discussed. State-of-the-art Large language models (LLMs) like GPT-4, Claude
-                and Gemini have showcased high performance in customer service applications. However, LLMs require
-                substantial computational resources and frequently rely on cloud APIs, creating concerns about latency
-                and privacy. Small language models (SLMs), ranging from one to ten billion parameters, address these
-                issues by combining pre-training with parameter-efficient fine-tuning using methods such as LoRA and
-                QLoRA. When coupled with retrieval-augmented generation and reinforcement learning from human or
-                AI feedback methods, SLMs can approach the accuracy of LLMs in domain-specific tasks while supporting
-                on-premise deployment and low-latency inference. This review is distinctive in that it surveys both LLMs
-                and SLM-based research in customer service, current SLM families, methods that can be used for domain
-                adaptation,current implementation of customer services in several domains and methods used to evaluate
-                language models in customer service tasks. It also highlights critical gaps, particularly limited evaluations
-                of SLMs against LLMs and proposes recommendations for developing efficient, secure and domain-aware
-                customer service models.
-             </p>
-        </div>
-
-        <div class="paper">
-            <h3>Deep Federated Learning: A Systematic Review of Methods, Applications, and Challenges</h3>
-            <p class="paper-meta">Lakshan Cooray, Janaka Sendanayake, Pramuditha Vithanaarachchi, Y. H. P. P. Priyadarshana | 2025</p>
-            <p class="paper-meta">Frontiers in Computer Science, Volume 7</p>
-            <p>Federated Learning (FL) represents a paradigm shift in machine learning, enabling collaborative model training on decentralized data while preserving user privacy. However, the transition from theory to real-world application is impeded by significant challenges, including high communication costs, statistical and system heterogeneity and persistent privacy vulnerabilities. These barriers critically limit the performance, scalability and security of FL systems. This paper provides a systematic review of the state-of-the-art solutions developed to address these fundamental obstacles. The review analyzes core methodological advancements, including advanced model aggregation methods, techniques to enhance communication efficiency such as model compression and decentralized training and strategies to combat statistical heterogeneity arising from non-IID data. Furthermore, it delves into emerging paradigms like Federated Meta-Learning and Federated Reinforcement Learning, alongside advanced architectural models such as hierarchical and blockchain-based systems. The practical impact of these advancements is contextualized through a review of key application domains, including healthcare, vehicular networks and the Internet of Things. A benchmark analysis is presented to assess the practical efficacy of these diverse techniques. In conclusion, this work synthesizes the critical trade-offs inherent in FL systems and highlights key directions for future research, offering a comprehensive guide for researchers and practitioners in this rapidly evolving field.</p>
-            <p><a href="https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2025.1617597/full">Published Paper</a></p>
-
-        </div>
-    </main>
-
-    <footer>
-        <p>&copy; Lakshan Cooray</p>
-    </footer>
-</body>
-</html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Publications | Lakshan Cooray</title><style>@import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap');
+:root{--bg:#fff;--fg:#1c2430;--mute:#5d6775;--link:#0b5f73;--line:#dde2e8;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#141a22;--fg:#e4e8ee;--mute:#9aa5b4;--link:#74c4d6;--line:#2b3441;color-scheme:dark}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:1.06rem/1.65 'Source Serif 4',Georgia,serif}
+.w{max-width:46rem;margin:auto;padding:1.5rem 1.25rem}a{color:var(--link)}
+nav{display:flex;flex-wrap:wrap;gap:1.25rem;border-bottom:1px solid var(--line);padding-bottom:.8rem}nav a{text-decoration:none}nav a[aria-current]{text-decoration:underline;text-underline-offset:.4em}
+h1{font-size:2.2rem;line-height:1.15;margin:.2rem 0}h2{font-size:1.35rem;margin:2.4rem 0 .6rem;border-bottom:1px solid var(--line)}h3{font-size:1.06rem;margin:1.2rem 0 .1rem}p{margin:.3rem 0 .7rem}
+.m{color:var(--mute)}.hero{display:flex;flex-wrap:wrap-reverse;gap:1.5rem;justify-content:space-between;align-items:center;margin-top:2rem}.hero div{flex:1 1 18rem}.hero img{width:10rem;height:10rem;object-fit:cover;border-radius:50%}
+li{margin-bottom:.6rem}iframe{width:100%;height:80vh;border:1px solid var(--line)}footer{margin-top:3rem;font-size:.9rem}
+nav{border-bottom:3px solid var(--link)}h2{color:var(--link);border-bottom-width:2px}
+.hero{background:color-mix(in srgb,var(--link) 10%,var(--bg));border-radius:.8rem;padding:1.5rem}.hero img{border:4px solid var(--link)}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0}.tags li{margin:0;border:1px solid var(--link);border-radius:2rem;padding:.2rem .9rem}
+.pdf{height:75vh;overflow-y:auto;background:var(--line);padding:.75rem;border-radius:.5rem}.pdf img{display:block;width:100%;margin-bottom:.75rem}
+.links{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0}.links a{display:flex;align-items:center;gap:.5rem;border:1px solid var(--line);border-radius:.5rem;padding:.4rem .8rem;text-decoration:none;overflow-wrap:anywhere}.links a:hover{border-color:var(--link)}.i{width:1.1rem;height:1.1rem;flex:none}
+.entry{border-left:3px solid var(--link);padding-left:1rem;margin:1rem 0}.entry h3{margin:0}.entry p{margin:.1rem 0}
+.w{max-width:90rem;padding-inline:clamp(1rem,4vw,4rem)}p{max-width:80ch}img{max-width:100%}body{overflow-wrap:anywhere}
+.pdf{max-width:60rem}
+@media(min-width:60rem){body{font-size:1.12rem}.entry{display:inline-block;vertical-align:top;width:calc(50% - .8rem);margin-right:.8rem}}
+nav a,.links a,.tags li,.entry,.hero img,li{transition:color .2s,background-color .2s,transform .2s,box-shadow .2s}
+nav a:hover{color:var(--fg);text-decoration:underline;text-underline-offset:.4em}
+.links a:hover,.tags li:hover{background:var(--link);color:var(--bg);border-color:var(--link);transform:translateY(-3px);box-shadow:0 4px 10px #0003}
+.entry{padding-block:.4rem;border-radius:0 .5rem .5rem 0}.entry:hover{background:color-mix(in srgb,var(--link) 9%,var(--bg));transform:translateX(4px)}
+.hero img:hover{transform:scale(1.05)}section li:not(.tags li):hover{color:var(--link)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;transform:none!important}} 
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);align-items:center;gap:.4rem;border-bottom:1px solid var(--line);padding:.6rem 0}
+.brand{font-weight:600;font-size:1.25rem;margin-right:auto}nav a{padding:.3rem 1rem;border-radius:2rem}nav a:hover{text-decoration:none;background:color-mix(in srgb,var(--link) 14%,var(--bg))}
+nav a[aria-current],nav a[aria-current]:hover{background:var(--link);color:var(--bg);text-decoration:none}
+.focus{display:flex;flex-wrap:wrap;gap:.5rem}.focus span{font-size:.9rem;border:1px solid var(--link);color:var(--link);border-radius:2rem;padding:.15rem .8rem}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:no-preference){@supports (animation-timeline:view()){
+h2,.entry,.tags,.links,section li{animation:rise both linear;animation-timeline:view();animation-range:entry 0% entry 90%}
+@keyframes rise{from{opacity:0;translate:0 1.5rem}to{opacity:1;translate:0 0}}
+nav::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:3px;background:var(--link);transform-origin:left;animation:bar linear;animation-timeline:scroll(root)}
+@keyframes bar{from{transform:scaleX(0)}to{transform:scaleX(1)}}}}
+.pv{font:inherit;font-size:.9rem;cursor:pointer;border:1px solid var(--link);background:none;color:var(--link);border-radius:2rem;padding:.1rem .9rem}.pv[aria-expanded=true]{background:var(--link);color:var(--bg)}
+.panel{margin:.6rem 0;padding:.5rem 1rem;border:1px solid var(--line);border-radius:.6rem;color:var(--fg)}.panel iframe{width:100%;height:70vh;border:0}</style></head><body><div class="w"><nav><span class="brand">Lakshan Cooray</span><a href="index.html">Home</a><a href="publications.html" aria-current=page>Publications</a><a href="projects.html">Projects</a><a href="cv.html">CV</a></nav><h1>Publications</h1><h2>Journal articles</h2><ul><li><strong>L. Cooray</strong>, D. Sumanathilaka, P. V. Raju. “Can Small Language Models Handle Context-Summarized Multi-Turn Customer-Service QA? A Synthetic Data-Driven Comparative Evaluation.” <span class="m">Frontiers in Artificial Intelligence, 2026</span> <a href="https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1804284/abstract">Paper</a>, <a href="https://arxiv.org/pdf/2602.00665">Read PDF</a>, <a href="https://arxiv.org/abs/2602.00665">Preprint</a>, <a href="https://github.com/Lakshan2023/Small_language_models_for_multi_turn_context_summarized_conversations">Code</a>, <a href="https://huggingface.co/datasets/Lakshan2003/customer-support-client-agent-conversations">Dataset</a></li><li><strong>L. Cooray</strong>, J. Sendanayake, P. Vithanaarachchi, Y. H. P. P. Priyadarshana. “Deep Federated Learning: A Systematic Review of Methods, Applications, and Challenges.” <span class="m">Frontiers in Computer Science, 2025</span> <a href="https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2025.1617597/full">Paper</a></li></ul><h2>Under review and revision</h2><ul><li><strong>L. Cooray</strong>, N. Senanayake, D. Sumanathilaka. “Monocular Depth Estimation for Autonomous Driving: A Survey on Deep Learning Methods, Multi-Task Learning and Robustness in Real-World Conditions.” <span class="m">Under review at The Visual Computer</span></li><li>Vidura, D. Sumanathilaka, <strong>L. Cooray</strong>, U. Jagodage. “Lexical Mapping for a Critically Endangered and Non-Digitalized Language: The Case Study of Vedda–Sinhala.” <span class="m">Under review</span></li><li><strong>L. Cooray</strong>, D. Sumanathilaka, P. V. Raju. “From LLMs to SLMs: Advancements, Challenges and Future Directions of Language Models for Customer Interactions.” <span class="m">Under revision at Natural Language Processing, Cambridge University Press</span></li></ul><h2>Thesis</h2><ul><li><strong>L. Cooray</strong>. “Developing and Evaluating Low-Parameterized Language Models for Customer Service Client-Agent Conversations.” <span class="m">BSc thesis, IIT and Robert Gordon University, 2026</span></li></ul><footer class="m">© 2026 Lakshan Cooray</footer></div><script>[["Can Small Language", "customer-service-qa"], ["Deep Federated", "federated-learning-review"], ["Monocular Depth", "depth-survey"], ["Lexical Mapping", "vedda-sinhala"], ["From LLMs to SLMs", "llms-to-slms"], ["Developing and Evaluating", "thesis"]].forEach(([t,n])=>{var u='papers/'+n+'/paper.pdf';fetch(u,{method:'HEAD'}).then(r=>{if(!r.ok)return;var li=[...document.querySelectorAll('li')].find(e=>e.textContent.includes(t));if(!li)return;var a=document.createElement('a');a.href=u;a.textContent=n=='thesis'?'Read thesis':'PDF copy';li.append(' ',a)}).catch(()=>{})})</script><script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script><script>
+async function show(url,panel){
+  var box=document.createElement('div');box.className='pdf';box.tabIndex=0;box.textContent='Loading PDF…';panel.append(box);
+  try{
+    pdfjsLib.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+    var doc=await pdfjsLib.getDocument(url).promise;box.textContent='';
+    for(var i=1;i<=doc.numPages;i++){
+      var page=await doc.getPage(i),view=page.getViewport({scale:1.6}),c=document.createElement('canvas');
+      c.width=view.width;c.height=view.height;c.style.cssText='display:block;width:100%;margin-bottom:.75rem';box.append(c);
+      await page.render({canvasContext:c.getContext('2d'),viewport:view}).promise;
+    }
+  }catch(e){box.textContent=e.name==='MissingPDFException'?'The PDF has not been added yet.':'The PDF could not be shown here.';}
+}
+</script><script>(function(){var A={"can small language models hand": "Customer-service question answering (QA) systems increasingly rely on conversational language understanding. While Large Language Models (LLMs) achieve strong performance, their high computational cost and deployment constraints limit practical use in resource-constrained environments. Small Language Models (SLMs) provide a more efficient alternative, yet their effectiveness for multi-turn customer-service QA remains underexplored, particularly in scenarios requiring dialogue continuity and contextual understanding. In this study, we evaluate whether instruction-tuned SLMs, fine-tuned using parameter-efficient finetuning, can effectively handle context-summarized multi-turn customer-service QA while preserving contextual consistency, response quality and task relevance under computational constraints. We further investigate instruction-tuned SLMs for context-summarized multi-turn customer-service QA using a history summarization strategy to preserve essential conversational state and introduce a conversation stage-based qualitative analysis to evaluate model behavior across different phases of customer-service interactions. The main contributions of this work include the application of parameter-efficient fine-tuning to adapt SLMs for context-summarized multi-turn customer-service QA, a synthetic data construction pipeline for generating a context-summarized multi-turn QA dataset, and a structured evaluation framework combining quantitative metrics with human and LLM-as-a-judge assessments for customer-service QA evaluation. Nine instruction-tuned SLMs are evaluated against three commercial LLMs using lexical and semantic similarity metrics alongside qualitative assessments, including human evaluation and LLM-as-a-judge methods. Results show notable variation across SLMs, with some models demonstrating near-LLM performance, while others struggle to maintain dialogue continuity and contextual alignment. These findings highlight both the potential and current limitations of low-parameter language models for real-world customer-service QA systems.", "monocular depth estimation for": "Comprehensive survey covering supervised, self-supervised, transformer-based, and multi-task depth estimation methods for autonomous driving systems. The survey examines recent advances in convolutional neural networks, vision transformers, and attention mechanisms for monocular depth prediction. Includes detailed KITTI benchmark analysis and evaluation protocols under standard and adverse conditions (rain, fog, night driving).", "from llms to slms: advancement": "Over the past decade, digital customer services have become increasingly common, spanning automated\n                call centres, chat applications, email support and social media. The advancements in natural language\n                processing have made it possible to migrate from rule-based approaches to conversational agents that\n                can interpret and reason about user queries. This paper discusses language model research in customer\n                service mainly based on client-agent question and answering implementations. Furthermore, usage in\n                customer service scenarios in tasks such as intent detection, customer sentiment analysis and dialogue\n                summarisation will be discussed. State-of-the-art Large language models (LLMs) like GPT-4, Claude\n                and Gemini have showcased high performance in customer service applications. However, LLMs require\n                substantial computational resources and frequently rely on cloud APIs, creating concerns about latency\n                and privacy. Small language models (SLMs), ranging from one to ten billion parameters, address these\n                issues by combining pre-training with parameter-efficient fine-tuning using methods such as LoRA and\n                QLoRA. When coupled with retrieval-augmented generation and reinforcement learning from human or\n                AI feedback methods, SLMs can approach the accuracy of LLMs in domain-specific tasks while supporting\n                on-premise deployment and low-latency inference. This review is distinctive in that it surveys both LLMs\n                and SLM-based research in customer service, current SLM families, methods that can be used for domain\n                adaptation,current implementation of customer services in several domains and methods used to evaluate\n                language models in customer service tasks. It also highlights critical gaps, particularly limited evaluations\n                of SLMs against LLMs and proposes recommendations for developing efficient, secure and domain-aware\n                customer service models.", "deep federated learning: a sys": "Federated Learning (FL) represents a paradigm shift in machine learning, enabling collaborative model training on decentralized data while preserving user privacy. However, the transition from theory to real-world application is impeded by significant challenges, including high communication costs, statistical and system heterogeneity and persistent privacy vulnerabilities. These barriers critically limit the performance, scalability and security of FL systems. This paper provides a systematic review of the state-of-the-art solutions developed to address these fundamental obstacles. The review analyzes core methodological advancements, including advanced model aggregation methods, techniques to enhance communication efficiency such as model compression and decentralized training and strategies to combat statistical heterogeneity arising from non-IID data. Furthermore, it delves into emerging paradigms like Federated Meta-Learning and Federated Reinforcement Learning, alongside advanced architectural models such as hierarchical and blockchain-based systems. The practical impact of these advancements is contextualized through a review of key application domains, including healthcare, vehicular networks and the Internet of Things. A benchmark analysis is presented to assess the practical efficacy of these diverse techniques. In conclusion, this work synthesizes the critical trade-offs inherent in FL systems and highlights key directions for future research, offering a comprehensive guide for researchers and practitioners in this rapidly evolving field."},F={"Can Small": "customer-service-qa", "Deep Federated": "federated-learning-review", "Monocular": "depth-survey", "Lexical": "vedda-sinhala", "From LLMs": "llms-to-slms", "Developing and": "thesis"};
+var root=document.getElementById('p-publications')||document;
+root.querySelectorAll('li').forEach(function(li){var t=li.textContent,l=t.toLowerCase();
+var b=document.createElement('button'),p=document.createElement('div');b.className='pv';b.textContent='Preview';b.setAttribute('aria-expanded','false');p.className='panel';p.hidden=true;
+var k=Object.keys(A).find(function(x){return l.includes(x)});var h=document.createElement('p');h.textContent=k?A[k]:'No abstract has been added yet.';p.append(h);li.append(' ',b,p);var done=false;
+b.onclick=function(){p.hidden=!p.hidden;b.setAttribute('aria-expanded',!p.hidden);b.textContent=p.hidden?'Preview':'Close preview';if(done||root!==document||p.hidden)return;done=true;
+var n=Object.keys(F).find(function(x){return t.includes(x)});if(n)show('papers/'+F[n]+'/paper.pdf',p)}})})()</script></body></html>

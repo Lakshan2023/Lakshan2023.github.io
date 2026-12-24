@@ -1,207 +1,36 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projects - Lakshan Cooray</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-            line-height: 1.6;
-            color: #333;
-        }
-
-        /* Navigation Bar */
-        nav {
-            background: #2c2c2c;
-            color: white;
-            padding: 20px 40px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        nav .site-title {
-            font-size: 1.3rem;
-            font-weight: 600;
-            color: white;
-            text-decoration: none;
-        }
-
-        nav .site-title:hover {
-            text-decoration: underline;
-        }
-
-        nav ul {
-            list-style: none;
-            display: flex;
-            gap: 2rem;
-            margin: 0;
-        }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            font-size: 0.95rem;
-            transition: opacity 0.3s;
-        }
-
-        nav a:hover {
-            opacity: 0.8;
-        }
-
-        /* Main Content */
-        main {
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 40px 20px;
-            color: #444;
-            line-height: 1.8;
-        }
-
-        h2 {
-            font-size: 1.3rem;
-            font-weight: 600;
-            margin-top: 2rem;
-            margin-bottom: 1.5rem;
-        }
-
-        h3 {
-            font-size: 1rem;
-            font-weight: 600;
-            margin-top: 1.5rem;
-            margin-bottom: 0.5rem;
-        }
-
-        p {
-            margin-bottom: 1rem;
-            color: #555;
-        }
-
-        a {
-            color: #0066cc;
-            text-decoration: none;
-        }
-
-        a:hover {
-            text-decoration: underline;
-        }
-
-        .project {
-            margin-bottom: 2rem;
-            padding-bottom: 2rem;
-            border-bottom: 1px solid #ddd;
-        }
-
-        .project:last-child {
-            border-bottom: none;
-        }
-
-        .project-meta {
-            font-size: 0.9rem;
-            color: #999;
-            margin-bottom: 0.5rem;
-        }
-
-        footer {
-            text-align: center;
-            padding: 2rem;
-            color: #999;
-            font-size: 0.9rem;
-            border-top: 1px solid #ddd;
-        }
-
-        @media (max-width: 768px) {
-            nav {
-                flex-direction: column;
-                gap: 1rem;
-                text-align: center;
-            }
-
-            nav ul {
-                flex-wrap: wrap;
-                justify-content: center;
-                gap: 1rem;
-            }
-
-            main {
-                padding: 20px 15px;
-            }
-        }
-    </style>
-</head>
-<body>
-    <nav>
-        <a href="index.html" class="site-title">Lakshan Cooray</a>
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="publications.html">Publications</a></li>
-            <li><a href="projects.html">Projects</a></li>
-            <li><a href="contact.html">Contact</a></li>
-        </ul>
-    </nav>
-
-    <main>
-        <h2>Projects</h2>
-
-        <div class="project">
-            <h3>Sysco Pulse: Graph RAG-Based Analytical Chatbot</h3>
-            <p class="project-meta">NLP / Knowledge Graphs | 2024</p>
-            <p>Graph RAG-based analytical chatbot for customer, vendor, and stock analytics with table generation, visualization (Plotly), and reasoning capabilities using GPT-4.1 and Neo4j. Features include dynamic table generation from queries, interactive Plotly visualizations, and multi-hop reasoning over knowledge graphs. Achieved Second Runner-Up at Codefest 2024 (SLIIT, Sri Lanka).</p>
-            <p><strong>Technologies:</strong> Graph RAG, Neo4j, GPT-4.1, Plotly, Python, Knowledge Graphs, NLP</p>
-        </div>
-
-        <div class="project">
-            <h3>Monocular Depth Estimation Case Study</h3>
-            <p class="project-meta">Computer Vision | 2025</p>
-            <p>Case study on monocular depth estimation using KITTI and Virtual KITTI datasets. Replicated Eigen network and Depth Prediction Transformer models for benchmarking under standard and adverse conditions (rain, fog, low-light scenarios). Includes comprehensive evaluation on KITTI Eigen split with standard metrics.</p>
-            <p><strong>Technologies:</strong> PyTorch, KITTI, Transformers, Computer Vision, Deep Learning</p>
-        </div>
-
-        <div class="project">
-            <h3>SafeGuard: Edge AI-Based Construction Safety Monitoring System</h3>
-            <p class="project-meta">Edge AI / Safety | 2025</p>
-            <p>Edge AI system for construction site entrance featuring facial recognition, personal protective equipment (PPE) detection, and health monitoring on Raspberry Pi. Enables automated worker check-in and real-time safety compliance monitoring. Designed for on-device inference to minimize latency and privacy concerns.</p>
-            <p><strong>Technologies:</strong> Raspberry Pi, Computer Vision, Edge AI, TensorFlow, Facial Recognition</p>
-        </div>
-
-        <div class="project">
-            <h3>FrauxAI: Machine Learning-Based Fraud Detection for Mobile Banking</h3>
-            <p class="project-meta">Machine Learning / Security | 2024</p>
-            <p>Machine learning models for payment fraud detection with facial recognition-based login. Integrated as a mobile banking SDK for deployment in Sri Lankan financial applications. Combines transaction pattern analysis, behavioral biometrics, and facial authentication.</p>
-            <p><strong>Technologies:</strong> Machine Learning, Facial Recognition, Mobile SDK, TensorFlow, Scikit-learn</p>
-        </div>
-
-        <div class="project">
-            <h3>Financial and Non-Financial Data Analytical Chatbot</h3>
-            <p class="project-meta">NLP / Data Analytics | 2024</p>
-            <p>Conversational and analytical chatbot for financial and non-financial data analysis. Built using LB Finance Sri Lanka annual report integration with analytical query capabilities and visualization support. Processes both structured and unstructured data from annual reports.</p>
-            <p><strong>Technologies:</strong> NLP, LLMs, Data Analytics, Python, Financial Analysis</p>
-        </div>
-
-        <div class="project">
-            <h3>Cranium Cryptics: Brain Disease Detection Application</h3>
-            <p class="project-meta">Computer Vision / Medical AI | 2024</p>
-            <p>Web application for detecting tumor, Alzheimer's, and ischemic stroke using CNN models (VGG16, VGG19, ResNet50, EfficientNet) with Flask backend. Provides medical professionals with automated diagnostic support through medical image analysis.</p>
-            <p><strong>Technologies:</strong> CNN, Flask, TensorFlow, Medical AI, Medical Image Analysis</p>
-        </div>
-
-        <div class="project">
-            <h3>Adaptive Genetic Algorithm for Vehicle Routing Problem with Time Windows</h3>
-            <p class="project-meta">Optimization / Algorithms | 2025</p>
-            <p>Adaptive genetic algorithm with machine learning-based parameter control for vehicle routing problem with time windows (VRPTW). Optimizes routes under time window and capacity constraints. Suitable for real-world logistics and delivery optimization applications.</p>
-            <p><strong>Technologies:</strong> Genetic Algorithm, Optimization, Machine Learning, Operations Research</p>
-        </div>
-    </main>
-
-    <footer>
-        <p>&copy; Lakshan Cooray</p>
-    </footer>
-</body>
-</html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Projects | Lakshan Cooray</title><style>@import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap');
+:root{--bg:#fff;--fg:#1c2430;--mute:#5d6775;--link:#0b5f73;--line:#dde2e8;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#141a22;--fg:#e4e8ee;--mute:#9aa5b4;--link:#74c4d6;--line:#2b3441;color-scheme:dark}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:1.06rem/1.65 'Source Serif 4',Georgia,serif}
+.w{max-width:46rem;margin:auto;padding:1.5rem 1.25rem}a{color:var(--link)}
+nav{display:flex;flex-wrap:wrap;gap:1.25rem;border-bottom:1px solid var(--line);padding-bottom:.8rem}nav a{text-decoration:none}nav a[aria-current]{text-decoration:underline;text-underline-offset:.4em}
+h1{font-size:2.2rem;line-height:1.15;margin:.2rem 0}h2{font-size:1.35rem;margin:2.4rem 0 .6rem;border-bottom:1px solid var(--line)}h3{font-size:1.06rem;margin:1.2rem 0 .1rem}p{margin:.3rem 0 .7rem}
+.m{color:var(--mute)}.hero{display:flex;flex-wrap:wrap-reverse;gap:1.5rem;justify-content:space-between;align-items:center;margin-top:2rem}.hero div{flex:1 1 18rem}.hero img{width:10rem;height:10rem;object-fit:cover;border-radius:50%}
+li{margin-bottom:.6rem}iframe{width:100%;height:80vh;border:1px solid var(--line)}footer{margin-top:3rem;font-size:.9rem}
+nav{border-bottom:3px solid var(--link)}h2{color:var(--link);border-bottom-width:2px}
+.hero{background:color-mix(in srgb,var(--link) 10%,var(--bg));border-radius:.8rem;padding:1.5rem}.hero img{border:4px solid var(--link)}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0}.tags li{margin:0;border:1px solid var(--link);border-radius:2rem;padding:.2rem .9rem}
+.pdf{height:75vh;overflow-y:auto;background:var(--line);padding:.75rem;border-radius:.5rem}.pdf img{display:block;width:100%;margin-bottom:.75rem}
+.links{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0}.links a{display:flex;align-items:center;gap:.5rem;border:1px solid var(--line);border-radius:.5rem;padding:.4rem .8rem;text-decoration:none;overflow-wrap:anywhere}.links a:hover{border-color:var(--link)}.i{width:1.1rem;height:1.1rem;flex:none}
+.entry{border-left:3px solid var(--link);padding-left:1rem;margin:1rem 0}.entry h3{margin:0}.entry p{margin:.1rem 0}
+.w{max-width:90rem;padding-inline:clamp(1rem,4vw,4rem)}p{max-width:80ch}img{max-width:100%}body{overflow-wrap:anywhere}
+.pdf{max-width:60rem}
+@media(min-width:60rem){body{font-size:1.12rem}.entry{display:inline-block;vertical-align:top;width:calc(50% - .8rem);margin-right:.8rem}}
+nav a,.links a,.tags li,.entry,.hero img,li{transition:color .2s,background-color .2s,transform .2s,box-shadow .2s}
+nav a:hover{color:var(--fg);text-decoration:underline;text-underline-offset:.4em}
+.links a:hover,.tags li:hover{background:var(--link);color:var(--bg);border-color:var(--link);transform:translateY(-3px);box-shadow:0 4px 10px #0003}
+.entry{padding-block:.4rem;border-radius:0 .5rem .5rem 0}.entry:hover{background:color-mix(in srgb,var(--link) 9%,var(--bg));transform:translateX(4px)}
+.hero img:hover{transform:scale(1.05)}section li:not(.tags li):hover{color:var(--link)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;transform:none!important}} 
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);align-items:center;gap:.4rem;border-bottom:1px solid var(--line);padding:.6rem 0}
+.brand{font-weight:600;font-size:1.25rem;margin-right:auto}nav a{padding:.3rem 1rem;border-radius:2rem}nav a:hover{text-decoration:none;background:color-mix(in srgb,var(--link) 14%,var(--bg))}
+nav a[aria-current],nav a[aria-current]:hover{background:var(--link);color:var(--bg);text-decoration:none}
+.focus{display:flex;flex-wrap:wrap;gap:.5rem}.focus span{font-size:.9rem;border:1px solid var(--link);color:var(--link);border-radius:2rem;padding:.15rem .8rem}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:no-preference){@supports (animation-timeline:view()){
+h2,.entry,.tags,.links,section li{animation:rise both linear;animation-timeline:view();animation-range:entry 0% entry 90%}
+@keyframes rise{from{opacity:0;translate:0 1.5rem}to{opacity:1;translate:0 0}}
+nav::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:3px;background:var(--link);transform-origin:left;animation:bar linear;animation-timeline:scroll(root)}
+@keyframes bar{from{transform:scaleX(0)}to{transform:scaleX(1)}}}}
+.pv{font:inherit;font-size:.9rem;cursor:pointer;border:1px solid var(--link);background:none;color:var(--link);border-radius:2rem;padding:.1rem .9rem}.pv[aria-expanded=true]{background:var(--link);color:var(--bg)}
+.panel{margin:.6rem 0;padding:.5rem 1rem;border:1px solid var(--line);border-radius:.6rem;color:var(--fg)}.panel iframe{width:100%;height:70vh;border:0}</style></head><body><div class="w"><nav><span class="brand">Lakshan Cooray</span><a href="index.html">Home</a><a href="publications.html">Publications</a><a href="projects.html" aria-current=page>Projects</a><a href="cv.html">CV</a></nav><h1>Projects</h1><h3>Sinhala multiple-choice question answering</h3><p class="m">2026</p><p>Two-stage LoRA fine-tuning of Qwen3.5-4B. First Runner-Up, Sinhala MMLU Shared Task.</p><h3>Topic modelling of Sri Lankan Reddit discussions</h3><p class="m">2026</p><p>Multimodal analysis of public discussion to inform education reform.</p><h3>Adaptive genetic algorithm for vehicle routing</h3><p class="m">2025</p><p>ML-based parameter control for routing with time windows.</p><h3>Monocular depth estimation for autonomous driving</h3><p class="m">2025</p><p>Benchmarked Eigen and DPT models on KITTI and Virtual KITTI, including adverse weather.</p><h3>SafeGuard</h3><p class="m">2025</p><p>Edge AI construction site safety monitoring on Raspberry Pi.</p><h3>Sysco Pulse</h3><p class="m">2024</p><p>Graph RAG analytics chatbot with Neo4j. Bronze Award, SLIIT CODEFEST AI Sprint 2024.</p><h3>FrauxAI</h3><p class="m">2024, at Arimac</p><p>Explainable fraud detection and face authentication for mobile banking.</p><h3>Annual report analysis chatbot</h3><p class="m">2024, at Arimac</p><p>Financial and non-financial analysis of company reports.</p><h3>Cranium Cryptics</h3><p class="m">2024</p><p>MRI-based detection of brain tumours, Alzheimer’s disease and stroke.</p><footer class="m">© 2026 Lakshan Cooray</footer></div></body></html>

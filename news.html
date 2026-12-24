@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="News and milestones from Lakshan Cooray.">
+  
   <title>News | Lakshan Cooray</title>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=DM+Sans:wght@500;600;700&display=swap');
@@ -30,10 +30,39 @@
     .gallery-dots{display:flex;justify-content:center;gap:.4rem}
     .gallery-dot{width:.65rem;height:.65rem;padding:0;border:1px solid #fff;border-radius:50%;background:#111b28a8;cursor:pointer}
     .gallery-dot[aria-current="true"]{background:#fff;transform:scale(1.2)}
-  </style>
+  
+nav{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+nav .nav-links{display:flex;align-items:center;gap:1rem}
+nav .menu-toggle{display:none;margin-left:auto;border:0;background:transparent;color:inherit;padding:.4rem;cursor:pointer;line-height:0}
+nav .menu-toggle svg{width:1.5rem;height:1.5rem;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+nav .menu-toggle .icon-close{display:none}
+@media(max-width: 42rem){nav .menu-toggle{display:inline-flex}nav .nav-links{display:none;flex:0 0 100%;flex-direction:column;align-items:stretch;gap:.15rem;padding:.5rem 0}nav .nav-links.is-open{display:flex}nav .nav-links a{padding:.55rem .25rem}nav .brand{margin-right:auto}}
+</style>
+
+  <meta name="description" content="Research, publication, graduation, and award updates from Lakshan Cooray, including the Sinhala MMLU Shared Task and recent journal papers.">
+  <link rel="canonical" href="https://lakshan2023.github.io/news.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Lakshan Cooray">
+  <meta property="og:title" content="News | Lakshan Cooray">
+  <meta property="og:description" content="Research, publication, graduation, and award updates from Lakshan Cooray, including the Sinhala MMLU Shared Task and recent journal papers.">
+  <meta property="og:url" content="https://lakshan2023.github.io/news.html">
+  <meta property="og:image" content="https://lakshan2023.github.io/profile.jpeg">
+  <meta property="og:image:alt" content="Lakshan Cooray">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="News | Lakshan Cooray">
+  <meta name="twitter:description" content="Research, publication, graduation, and award updates from Lakshan Cooray, including the Sinhala MMLU Shared Task and recent journal papers.">
+  <meta name="twitter:image" content="https://lakshan2023.github.io/profile.jpeg">
 </head>
 <body><div class="w">
-  <nav><span class="brand">Lakshan Cooray</span><a href="index.html">Home</a><a href="publications.html">Publications</a><a href="projects.html">Projects</a><a href="news.html" aria-current="page">News</a><a href="cv.html">CV</a></nav>
+  <nav><span class="brand">Lakshan Cooray</span><button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-nav-links"><svg class="icon-menu" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg><svg class="icon-close" aria-hidden="true" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg></button><div class="nav-links" id="primary-nav-links"><a href="index.html">Home</a><a href="publications.html">Publications</a><a href="projects.html">Projects</a><a href="news.html" aria-current="page">News</a><a href="cv.html">CV</a></div></nav><script>
+document.querySelectorAll('nav .menu-toggle').forEach(function(button){
+  var links=document.getElementById(button.getAttribute('aria-controls'));
+  function setOpen(open){button.setAttribute('aria-expanded',String(open));button.setAttribute('aria-label',open?'Close navigation menu':'Open navigation menu');links.classList.toggle('is-open',open);button.querySelector('.icon-menu').style.display=open?'none':'';button.querySelector('.icon-close').style.display=open?'':'none';}
+  button.addEventListener('click',function(){setOpen(button.getAttribute('aria-expanded')!=='true')});
+  links.addEventListener('click',function(event){if(event.target.closest('a'))setOpen(false)});
+  document.addEventListener('keydown',function(event){if(event.key==='Escape')setOpen(false)});
+});
+</script>
   <main>
     <h1>News</h1>
     <p class="m intro">Recent milestones and publications.</p>

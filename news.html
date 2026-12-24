@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="News and milestones from Lakshan Cooray.">
+  <title>News | Lakshan Cooray</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=DM+Sans:wght@500;600;700&display=swap');
+    :root{--bg:#fff;--fg:#1c2430;--mute:#5d6775;--link:#0b5f73;--line:#dde2e8;color-scheme:light}
+    @media(prefers-color-scheme:dark){:root{--bg:#141a22;--fg:#e4e8ee;--mute:#9aa5b4;--link:#74c4d6;--line:#2b3441;color-scheme:dark}}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:1.06rem/1.65 'Source Serif 4',Georgia,serif;overflow-wrap:anywhere}
+    .w{max-width:90rem;margin:auto;padding:1.5rem clamp(1rem,4vw,4rem)}a{color:var(--link)}
+    nav{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;align-items:center;gap:.4rem;border-bottom:1px solid var(--line);padding:.6rem 0;background:var(--bg)}nav a{text-decoration:none;padding:.3rem 1rem;border-radius:2rem}nav a[aria-current]{background:var(--link);color:var(--bg)}nav a:hover{text-decoration:underline;text-underline-offset:.4em}.brand{font-family:'DM Sans',sans-serif;font-weight:700;letter-spacing:-.045em;font-size:1.3rem;margin-right:auto;color:var(--fg)}
+    h1{font-size:2.2rem;line-height:1.15;margin:2rem 0 .35rem}h2{color:var(--link);font-size:1.35rem;margin:0 0 .3rem}p{max-width:80ch;margin:.35rem 0 .8rem}.m{color:var(--mute)}.intro{margin-bottom:2rem}
+    .news-item{display:grid;grid-template-columns:minmax(15rem, .85fr) minmax(0,1.5fr);gap:1.5rem;align-items:start;padding:1.5rem 0;border-top:2px solid var(--line)}.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(105px,1fr));gap:.5rem;align-content:start}.gallery img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:.7rem}.gallery-placeholder{min-height:14rem;grid-column:1/-1;border:1px dashed var(--line);border-radius:.7rem;background:color-mix(in srgb,var(--link) 7%,var(--bg));display:grid;place-items:center;text-align:center;padding:1.5rem;color:var(--mute)}.news-item figure span{max-width:22ch}.news-item time{display:block;color:var(--mute);font-size:.95rem;margin:.1rem 0 .7rem}.source{font-size:.95rem}.tag{display:inline-block;border:1px solid var(--link);border-radius:2rem;color:var(--link);padding:.05rem .7rem;font-size:.88rem;margin:.3rem .25rem .3rem 0}footer{margin-top:3rem;font-size:.9rem}
+    @media(max-width:42rem){.news-item{grid-template-columns:1fr}.gallery-placeholder{min-height:10rem}.brand{width:100%}}    html{scroll-behavior:smooth}
+    @media(prefers-reduced-motion:reduce){*{transition:none!important;transform:none!important}}
+    @media(prefers-reduced-motion:no-preference){@supports (animation-timeline:view()){
+      h2,.news-item{animation:rise both linear;animation-timeline:view();animation-range:entry 0% entry 90%}
+      @keyframes rise{from{opacity:0;translate:0 1.5rem}to{opacity:1;translate:0 0}}
+      nav::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:3px;background:var(--link);transform-origin:left;animation:bar linear;animation-timeline:scroll(root)}
+      @keyframes bar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+    }}    .gallery.is-carousel{position:relative;display:block;overflow:hidden;border-radius:.7rem;background:var(--line);aspect-ratio:4/3}
+    .gallery.is-carousel img{position:absolute;inset:0;display:block;width:100%;height:100%;aspect-ratio:auto;object-fit:cover;border-radius:0;opacity:0;transition:opacity 850ms cubic-bezier(.22,.61,.36,1);will-change:opacity}
+    .gallery.is-carousel img.is-active{opacity:1}
+    .gallery-controls{position:absolute;inset:auto .65rem .65rem;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:.5rem}
+    .gallery-arrow{width:2.4rem;height:2.4rem;border:1px solid #ffffff80;border-radius:50%;background:#111b28cc;color:#fff;font:inherit;font-size:1.35rem;line-height:1;cursor:pointer;backdrop-filter:blur(6px)}
+    .gallery-arrow:hover,.gallery-arrow:focus-visible{background:var(--link);outline:2px solid #fff;outline-offset:2px}
+    .gallery-dots{display:flex;justify-content:center;gap:.4rem}
+    .gallery-dot{width:.65rem;height:.65rem;padding:0;border:1px solid #fff;border-radius:50%;background:#111b28a8;cursor:pointer}
+    .gallery-dot[aria-current="true"]{background:#fff;transform:scale(1.2)}
+  </style>
+</head>
+<body><div class="w">
+  <nav><span class="brand">Lakshan Cooray</span><a href="index.html">Home</a><a href="publications.html">Publications</a><a href="projects.html">Projects</a><a href="news.html" aria-current="page">News</a><a href="cv.html">CV</a></nav>
+  <main>
+    <h1>News</h1>
+    <p class="m intro">Recent milestones and publications.</p>
+
+    <article class="news-item">
+      <div class="gallery" data-folder="images/news/awards/" aria-label="Gold Medal or award ceremony photos"><div class="gallery-placeholder"><span>Gold Medal or award photos<br>Add file names to this story's images.json</span></div><img src="images/news/awards/gold-medal-award-1.jpeg" alt="Gold Medal and award photo 1"><img src="images/news/awards/gold-medal-award-2.jpeg" alt="Gold Medal and award photo 2"></div>
+      <div>
+        <span class="tag">Awards</span><span class="tag">Graduation</span>
+        <h2>Received the Gold Medal and Best Final Year Research Project award</h2>
+        <time datetime="2026-12-02">December 2, 2026</time>
+        <p>I was honoured to receive the Dr. Gamini Wickramasinghe Gold Medal for the highest achievement in the programme and the Robert Gordon University Dean of School Award for Best Final Year Undergraduate Research Project.</p>
+        <p class="source"><a href="https://www.linkedin.com/in/lakshan-cooray/" rel="noopener">LinkedIn</a></p>
+      </div>
+    </article>
+    <article class="news-item">
+      <div class="gallery" data-folder="images/news/graduation/" aria-label="Graduation photos"><div class="gallery-placeholder"><span>Graduation photos<br>Add file names to this story's images.json</span></div><img src="images/news/graduation/graduation-1.jpeg" alt="Graduation photo"></div>
+      <div>
+        <span class="tag">Graduation</span>
+        <h2>Graduated with First Class Honours</h2>
+        <time datetime="2026-12-02">December 2, 2026 · Graduation</time>
+        <p>I graduated with First Class Honours in BSc (Hons) Artificial Intelligence and Data Science from the Informatics Institute of Technology, affiliated with Robert Gordon University, UK. I received my results on June 2, 2026.</p>
+        <p class="source"><a href="https://www.linkedin.com/in/lakshan-cooray/" rel="noopener">LinkedIn</a></p>
+      </div>
+    </article>
+    <article class="news-item">
+      <div class="gallery" data-folder="images/news/cognilex/" aria-label="Sinhala MMLU Shared Task team photos"><div class="gallery-placeholder"><span>Team Cognilex photos<br>Add file names to this story's images.json</span></div><img src="images/news/cognilex/cognilex-1.jpeg" alt="Cognilex team photo 1"><img src="images/news/cognilex/cognilex-2.jpeg" alt="Cognilex team photo 2"><img src="images/news/cognilex/cognilex-3.jpeg" alt="Cognilex team photo 3"></div>
+      <div>
+        <span class="tag">Research</span><span class="tag">Sinhala NLP</span>
+        <h2>Team Cognilex places first runner-up in the Sinhala MMLU Shared Task 2026</h2>
+        <time datetime="2026-11">November 2026</time>
+        <p>Our team from the Informatics Institute of Technology placed second in the Sinhala MMLU Shared Task 2026, with 64.43% accuracy. The task was organised by the University of Colombo School of Computing and IIT as part of ICTer 2026.</p>
+        <p>We built a two-stage fine-tuning pipeline for Qwen3.5-4B, adapting it first to Sinhala syllabus knowledge and then to examination multiple-choice questions. I worked with Vihindi Kotalawala, Binara Mendis and Deshan Sumanathilaka as Team Cognilex.</p>
+        <p class="source"><a href="https://www.linkedin.com/in/lakshan-cooray/" rel="noopener">LinkedIn</a></p>
+      </div>
+    </article>
+    <article class="news-item">
+      <div class="gallery" data-folder="images/news/slm-publication/" aria-label="Small language model research paper photos"><div class="gallery-placeholder"><span>Research publication photos<br>Add file names to this story's images.json</span></div><img src="images/news/slm-publication/customer-service-paper-1.png" alt="Customer-service language model paper preview"></div>
+      <div>
+        <span class="tag">Publication</span><span class="tag">Natural Language Processing</span>
+        <h2>Can Small Language Models Handle Context-Summarized Multi-Turn Customer-Service QA?</h2>
+        <time datetime="2026-06-02">June 2, 2026</time>
+        <p>My final-year research implementation paper was published in <em>Frontiers in Artificial Intelligence</em>. It studies small language models for context-summarized, multi-turn customer-service question answering.</p>
+        <p class="source"><a href="https://doi.org/10.3389/frai.2026.1804284" rel="noopener">Read the published paper</a> · <a href="https://www.linkedin.com/posts/lakshan-cooray_frontiers-can-small-language-models-handle-activity-7451265804102189056-R0yf" rel="noopener">LinkedIn post</a></p>
+      </div>
+    </article>
+    <article class="news-item">
+      <div class="gallery" data-folder="images/news/federated-learning-publication/" aria-label="Deep federated learning review paper photos"><div class="gallery-placeholder"><span>Research publication photos<br>Add file names to this story's images.json</span></div><img src="images/news/federated-learning-publication/federated-learning-paper-1.png" alt="Federated learning review paper preview"></div>
+      <div>
+        <span class="tag">Publication</span><span class="tag">Federated Learning</span>
+        <h2>Deep Federated Learning: A Systematic Review of Methods, Applications, and Challenges</h2>
+        <time datetime="2025-11-04">November 4, 2025</time>
+        <p>I co-authored this review of deep federated learning methods, applications, and challenges, published in <em>Frontiers in Computer Science</em>.</p>
+        <p class="source"><a href="https://doi.org/10.3389/fcomp.2025.1617597" rel="noopener">Read the published paper</a></p>
+      </div>
+    </article>  </main>
+  <footer class="m">© 2026 Lakshan Cooray</footer>
+</div><script>
+(() => {
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('.gallery').forEach((gallery) => {
+    const folder = gallery.dataset.folder;
+    if (!folder) return;
+    const placeholder = gallery.querySelector('.gallery-placeholder');
+    const existingImages = Array.from(gallery.querySelectorAll('img'));
+    if (existingImages.length) {
+      if (placeholder) placeholder.remove();
+      if (existingImages.length > 1) initializeCarousel(gallery, existingImages, reducedMotion);
+      return;
+    }
+    fetch(`${folder}images.json`).then((response) => {
+      if (!response.ok) throw new Error('Could not read the news image list');
+      return response.json();
+    }).then((files) => {
+      if (!Array.isArray(files)) throw new Error('News image list must be an array');
+      const requests = files.filter((file) => typeof file === 'string').map((file, index) => new Promise((resolve) => {
+        const image = new Image();
+        image.alt = `${gallery.getAttribute('aria-label')} (${index + 1})`;
+        image.loading = 'eager';
+        image.onload = () => resolve(image);
+        image.onerror = () => resolve(null);
+        image.src = `${folder}${encodeURIComponent(file)}`;
+      }));
+      return Promise.all(requests);
+    }).then((results) => {
+      const images = results.filter(Boolean);
+      if (!images.length) return;
+      if (placeholder) placeholder.remove();
+      gallery.append(...images);
+      if (images.length > 1) initializeCarousel(gallery, images, reducedMotion);
+    }).catch(() => {});
+  });
+
+  function initializeCarousel(gallery, images, reducedMotion) {
+    if (gallery.classList.contains('is-carousel')) return;
+
+    gallery.classList.add('is-carousel');
+    gallery.setAttribute('role', 'region');
+    gallery.setAttribute('aria-roledescription', 'carousel');
+    gallery.setAttribute('aria-label', gallery.getAttribute('aria-label') || 'Photo gallery');
+    let current = 0;
+    let timer = null;
+
+    const controls = document.createElement('div');
+    controls.className = 'gallery-controls';
+    const previous = document.createElement('button');
+    previous.className = 'gallery-arrow';
+    previous.type = 'button';
+    previous.setAttribute('aria-label', 'Previous image');
+    previous.textContent = '‹';
+    const dots = document.createElement('div');
+    dots.className = 'gallery-dots';
+    const next = document.createElement('button');
+    next.className = 'gallery-arrow';
+    next.type = 'button';
+    next.setAttribute('aria-label', 'Next image');
+    next.textContent = '›';
+    const dotButtons = images.map((image, index) => {
+      image.classList.toggle('is-active', index === 0);
+      image.setAttribute('aria-hidden', index === 0 ? 'false' : 'true');
+      const dot = document.createElement('button');
+      dot.className = 'gallery-dot';
+      dot.type = 'button';
+      dot.setAttribute('aria-label', `Show image ${index + 1} of ${images.length}`);
+      dot.setAttribute('aria-current', index === 0 ? 'true' : 'false');
+      dot.addEventListener('click', () => show(index));
+      dots.append(dot);
+      return dot;
+    });
+    controls.append(previous, dots, next);
+    gallery.append(controls);
+
+    function show(index) {
+      images[current].classList.remove('is-active');
+      images[current].setAttribute('aria-hidden', 'true');
+      dotButtons[current].setAttribute('aria-current', 'false');
+      current = (index + images.length) % images.length;
+      images[current].classList.add('is-active');
+      images[current].setAttribute('aria-hidden', 'false');
+      dotButtons[current].setAttribute('aria-current', 'true');
+    }
+    function stop() {
+      if (timer !== null) window.clearInterval(timer);
+      timer = null;
+    }
+    function start() {
+      if (reducedMotion || timer !== null) return;
+      timer = window.setInterval(() => show(current + 1), 5000);
+    }
+    previous.addEventListener('click', () => show(current - 1));
+    next.addEventListener('click', () => show(current + 1));
+    gallery.addEventListener('mouseenter', stop);
+    gallery.addEventListener('mouseleave', start);
+    gallery.addEventListener('focusin', stop);
+    gallery.addEventListener('focusout', (event) => {
+      if (!gallery.contains(event.relatedTarget)) start();
+    });
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) stop(); else start();
+    });
+    start();
+  }
+})();
+</script></body></html>

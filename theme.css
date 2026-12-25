@@ -9,9 +9,9 @@ nav .theme-toggle:hover,nav .theme-toggle:focus-visible{border-color:var(--link)
 .contact-links + .m{max-width:54rem;margin-top:.6rem}
 @media(max-width:42rem){
   nav{column-gap:.55rem;row-gap:.2rem}
-  nav .brand{width:auto;flex:0 1 auto;margin-right:0}
-  nav .menu-toggle{display:inline-flex;align-items:center;justify-content:center;flex:none;min-width:2.75rem;min-height:2.75rem;margin-left:0;padding:.6rem}
-  nav .theme-toggle{margin-left:auto}
+  nav .brand{width:auto;flex:0 1 auto;margin-right:auto}
+  nav .menu-toggle{order:2;display:inline-flex;align-items:center;justify-content:center;flex:none;min-width:2.75rem;min-height:2.75rem;margin-left:0;padding:.6rem;border:1px solid var(--line);border-radius:.8rem;background:color-mix(in srgb,var(--fg) 4%,var(--bg))}
+  nav .theme-toggle{order:2;margin-left:.45rem}
   nav .nav-links{order:4;align-items:flex-start}
   nav .nav-links a{width:auto;padding:.55rem .8rem;text-align:left}
   .links.contact-links{grid-template-columns:minmax(0,1fr)}

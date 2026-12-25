@@ -25,7 +25,7 @@
     .gallery.is-carousel img{position:absolute;inset:0;display:block;width:100%;height:100%;aspect-ratio:auto;object-fit:cover;border-radius:0;opacity:0;transition:opacity 850ms cubic-bezier(.22,.61,.36,1);will-change:opacity}
     .gallery.is-carousel img.is-active{opacity:1}
     .gallery-controls{position:absolute;inset:auto .65rem .65rem;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:.5rem}
-    .gallery-arrow{width:2.4rem;height:2.4rem;border:1px solid #ffffff80;border-radius:50%;background:#111b28cc;color:#fff;font:inherit;font-size:1.35rem;line-height:1;cursor:pointer;backdrop-filter:blur(6px)}
+    .gallery-arrow{width:2.4rem;height:2.4rem;border:1px solid #ffffff80;border-radius:50%;background:#111b28cc;color:#fff;font:inherit;font-size:1.35rem;line-height:1;cursor:pointer}
     .gallery-arrow:hover,.gallery-arrow:focus-visible{background:var(--link);outline:2px solid #fff;outline-offset:2px}
     .gallery-dots{display:flex;justify-content:center;gap:.4rem}
     .gallery-dot{width:.65rem;height:.65rem;padding:0;border:1px solid #fff;border-radius:50%;background:#111b28a8;cursor:pointer}
@@ -52,12 +52,12 @@ nav .menu-toggle .icon-close{display:none}
   <meta name="twitter:title" content="News | Lakshan Cooray">
   <meta name="twitter:description" content="Research, publication, graduation, and award updates from Lakshan Cooray, including the Sinhala MMLU Shared Task and recent journal papers.">
   <meta name="twitter:image" content="https://lakshan2023.github.io/profile.jpeg">
-<link rel="stylesheet" href="theme.css"><script src="theme.js" defer></script><meta name="author" content="Lakshan Cooray"><meta property="og:locale" content="en_US"><link rel="icon" href="/profile.jpeg" type="image/jpeg"><script type="application/ld+json">{"isPartOf":{"url":"https://lakshan2023.github.io/","name":"Lakshan Cooray","@type":"WebSite"},"name":"News | Lakshan Cooray","@context":"https://schema.org","description":"Research, publication, graduation, and award updates from Lakshan Cooray, including the Sinhala MMLU Shared Task and recent journal papers.","about":{"url":"https://lakshan2023.github.io/","name":"Lakshan Cooray","@type":"Person"},"@type":"CollectionPage","url":"https://lakshan2023.github.io/news.html"}</script></head>
+<link rel="stylesheet" href="theme.css"><script src="theme.js" defer></script><meta name="author" content="Lakshan Cooray"><meta property="og:locale" content="en_US"><link rel="icon" type="image/png" sizes="64x64" href="/favicon.png"><script type="application/ld+json">{"isPartOf":{"url":"https://lakshan2023.github.io/","name":"Lakshan Cooray","@type":"WebSite"},"name":"News | Lakshan Cooray","@context":"https://schema.org","description":"Research, publication, graduation, and award updates from Lakshan Cooray, including the Sinhala MMLU Shared Task and recent journal papers.","about":{"url":"https://lakshan2023.github.io/","name":"Lakshan Cooray","@type":"Person"},"@type":"CollectionPage","url":"https://lakshan2023.github.io/news.html"}</script></head>
 <body><div class="w">
   <nav><span class="brand">Lakshan Cooray</span><button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-nav-links"><svg class="icon-menu" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg><svg class="icon-close" aria-hidden="true" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg></button><div class="nav-links" id="primary-nav-links"><a href="index.html">Home</a><a href="publications.html">Publications</a><a href="projects.html">Projects</a><a href="news.html" aria-current="page">News</a><a href="cv.html">CV</a></div><button class="theme-toggle" type="button" aria-label="Switch color theme">Dark mode</button></nav><script>
 document.querySelectorAll('nav .menu-toggle').forEach(function(button){
   var links=document.getElementById(button.getAttribute('aria-controls'));
-  function setOpen(open){button.setAttribute('aria-expanded',String(open));button.setAttribute('aria-label',open?'Close navigation menu':'Open navigation menu');links.classList.toggle('is-open',open);button.querySelector('.icon-menu').style.display=open?'none':'';button.querySelector('.icon-close').style.display=open?'':'none';}
+  function setOpen(open){button.setAttribute('aria-expanded',String(open));button.setAttribute('aria-label',open?'Close navigation menu':'Open navigation menu');links.classList.toggle('is-open',open);button.querySelector('.icon-menu').style.display=open?'none':'';button.querySelector('.icon-close').style.display=open?'inline':'none';}
   button.addEventListener('click',function(){setOpen(button.getAttribute('aria-expanded')!=='true')});
   links.addEventListener('click',function(event){if(event.target.closest('a'))setOpen(false)});
   document.addEventListener('keydown',function(event){if(event.key==='Escape')setOpen(false)});
@@ -118,7 +118,7 @@ document.querySelectorAll('nav .menu-toggle').forEach(function(button){
         <p class="source"><a href="https://doi.org/10.3389/fcomp.2025.1617597" rel="noopener">Read the published paper</a></p>
       </div>
     </article>  </main>
-  <footer class="m">© 2026 Lakshan Cooray</footer>
+  <footer class="m">©<br>2026 Lakshan Cooray</footer>
 </div><script>
 (() => {
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;

@@ -3,6 +3,8 @@
 nav .theme-toggle{display:inline-grid;place-items:center;flex:none;width:2.5rem;height:2.5rem;border:1px solid var(--line);border-radius:.8rem;background:color-mix(in srgb,var(--fg) 4%,var(--bg));color:var(--fg);padding:.45rem;cursor:pointer;transition:background-color .2s,border-color .2s,color .2s}
 nav .theme-toggle svg{display:block;width:1.2rem;height:1.2rem;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 nav .theme-toggle:hover,nav .theme-toggle:focus-visible{border-color:var(--link);background:color-mix(in srgb,var(--link) 12%,var(--bg));outline:none}
+a.pv.download-button{display:inline-flex;align-items:center;min-height:2.5rem;padding:.45rem 1rem;text-decoration:none}
+a.pv.download-button:hover{background:var(--link);color:var(--bg)}
 .links.contact-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem;align-items:stretch;max-width:54rem}
 .contact-links a{min-width:0;min-height:3rem;justify-content:flex-start;overflow-wrap:anywhere;word-break:break-word}
 .contact-links a svg{pointer-events:none}
